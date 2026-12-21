@@ -4,7 +4,7 @@ The Marketing Working Group, or Marketing WG for short, focuses on various
 marketing and brand topics surrounding OpenBao. Its purpose and governance is
 outlined in the dedicated [charter](./CHARTER.md).
 
-* Lead: Vacant (TBD)
+* Lead: Michael Hofer (@karras)
 * Mailing list: [openbao-marketing-wg@lists.openssf.org](https://lists.openssf.org/g/openbao-marketing-wg)
 * Zulip: https://linuxfoundation.zulipchat.com/#narrow/channel/638131-openssf-openbao-wg-marketing
 
